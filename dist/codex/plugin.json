@@ -1,0 +1,19 @@
+{
+  "author": {
+    "email": "jon@jondwillis.com",
+    "name": "Jon Willis"
+  },
+  "description": "Exercise CCPA/GDPR privacy rights — discover who has your data, request deletion, opt out of sales, and export your data.",
+  "keywords": [
+    "ccpa",
+    "gdpr",
+    "privacy",
+    "deletion",
+    "do-not-sell",
+    "data-portability",
+    "data-brokers"
+  ],
+  "license": "Apache-2.0",
+  "name": "privacy-rights",
+  "version": "0.1.0"
+}

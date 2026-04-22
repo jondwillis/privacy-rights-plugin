@@ -1,0 +1,34 @@
+ir_version: "0.1"
+name: privacy-rights
+version: "0.1.0"
+description: "Exercise CCPA/GDPR privacy rights — discover who has your data, request deletion, opt out of sales, and export your data."
+author:
+  name: "Jon Willis"
+  email: "jon@jondwillis.com"
+license: "Apache-2.0"
+keywords:
+  - ccpa
+  - gdpr
+  - privacy
+  - deletion
+  - do-not-sell
+  - data-portability
+  - data-brokers
+
+targets: [claude-code, opencode, codex, cursor, openclaw]
+
+requires:
+  capabilities:
+    - skills
+    - agents
+    - instructions
+  permissions:
+    - network
+    - subprocess
+
+fallbacks:
+  agents:
+    opencode: agents-md-section
+    codex: agents-md-section
+    cursor: agents-md-section
+    openclaw: instruction-based
